@@ -1,0 +1,26 @@
+project:
+  start_year: 2015
+  end_year: 2026
+
+countries:
+  - United States
+  - Canada
+  - United Kingdom
+  - Ireland
+  - France
+  - Germany
+  - Netherlands
+  - Sweden
+  - Switzerland
+  - Israel
+  - China
+  - Japan
+  - South Korea
+  - India
+  - Singapore
+
+paths:
+  raw: data_raw
+  clean: data_clean
+  output_file: data_clean/ai_governance_tracker_country_year.csv
+  raw_file: data_raw/source_ai_governance.csv
